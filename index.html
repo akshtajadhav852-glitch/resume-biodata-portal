@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student Resume and Bio-data Portal">
+  <title>Campus Profiles | Student Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">CP</span><span>Campus<span class="brand-light">Profiles</span></span></a>
+    <nav><a class="nav-link active" href="index.html">Home</a><a class="nav-link" href="#students">Students</a><a class="nav-link" href="#about">About</a></nav>
+    <a class="top-cta" href="#students">Explore profiles <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="pulse"></span> STUDENT PROFILE DIRECTORY</div>
+        <h1>One place.<br><span>Four unique</span> profiles.</h1>
+        <p class="hero-copy">Explore student resumes and bio-data in one simple, organized portal. Choose a student to view their professional and personal profile.</p>
+        <a class="primary-btn" href="#students">Explore students <span>↓</span></a>
+        <div class="hero-meta"><div><strong>04</strong><span>Student profiles</span></div><i></i><div><strong>02</strong><span>Profile formats</span></div><i></i><div><strong>01</strong><span>Easy portal</span></div></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="profile-stack">
+          <div class="stack-card stack-back"><span class="mini-avatar">A</span><div><b>Academic profile</b><small>Education & skills</small></div><span class="stack-check">✓</span></div>
+          <div class="stack-card stack-front"><span class="mini-avatar purple">R</span><div><b>Resume & Bio-data</b><small>All in one place</small></div><span class="stack-arrow">↗</span></div>
+          <div class="floating-tag tag-top">✦ &nbsp; Simple to explore</div>
+          <div class="floating-tag tag-bottom">4 students · 8 profiles</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="students-section" id="students">
+      <div class="section-heading">
+        <div><div class="eyebrow dark-eyebrow">MEET THE STUDENTS</div><h2>Choose a profile</h2><p>Select any name to access their resume or bio-data.</p></div>
+        <div class="search-wrap"><span>⌕</span><input id="studentSearch" type="search" placeholder="Search student..." aria-label="Search student"></div>
+      </div>
+      <div class="student-grid" id="studentGrid">
+        <a class="student-card" href="student.html?person=aishwarya" data-name="aishwarya"><div class="card-top"><span class="student-number">01 / PROFILE</span><span class="card-arrow">↗</span></div><div class="avatar avatar-coral">A</div><h3>Aishwarya</h3><p>Student profile</p><div class="card-bottom"><span>View profile</span><span>→</span></div></a>
+        <a class="student-card" href="student.html?person=akshata" data-name="akshata"><div class="card-top"><span class="student-number">02 / PROFILE</span><span class="card-arrow">↗</span></div><div class="avatar avatar-blue">A</div><h3>Akshata</h3><p>Student profile</p><div class="card-bottom"><span>View profile</span><span>→</span></div></a>
+        <a class="student-card" href="student.html?person=chetana" data-name="chetana"><div class="card-top"><span class="student-number">03 / PROFILE</span><span class="card-arrow">↗</span></div><div class="avatar avatar-green">C</div><h3>Chetana</h3><p>Student profile</p><div class="card-bottom"><span>View profile</span><span>→</span></div></a>
+        <a class="student-card" href="student.html?person=parvati" data-name="parvati"><div class="card-top"><span class="student-number">04 / PROFILE</span><span class="card-arrow">↗</span></div><div class="avatar avatar-violet">P</div><h3>Parvati</h3><p>Student profile</p><div class="card-bottom"><span>View profile</span><span>→</span></div></a>
+      </div>
+      <p id="noResults" class="no-results" hidden>No student found. Try another name.</p>
+    </section>
+
+    <section class="how-section" id="about">
+      <div class="eyebrow dark-eyebrow">HOW IT WORKS</div><h2>Everything in three clicks.</h2>
+      <div class="steps"><article><span>01</span><h3>Choose a student</h3><p>Select one of the four student names from the directory.</p></article><article><span>02</span><h3>Pick a document</h3><p>Choose Resume for career details or Bio-data for personal details.</p></article><article><span>03</span><h3>View or print</h3><p>Read the profile and use Print / Save as PDF when needed.</p></article></div>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="index.html"><span class="brand-mark">CP</span><span>Campus<span class="brand-light">Profiles</span></span></a><p>Student Resume & Bio-data Portal</p><span>© 2026 CampusProfiles</span></footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="js/script.js"></script>
+</body>
+</html>
