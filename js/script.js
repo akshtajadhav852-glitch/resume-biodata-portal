@@ -76,8 +76,9 @@ $(function () {
       document.title = data.name + " | Choose Profile";
       $("#personName").text(data.name);
       $("#personAvatar").text(data.initial).removeClass("avatar-blue avatar-coral avatar-green avatar-violet").addClass(data.color);
-      $("#resumeLink").attr("href", "profile.html?person=" + person + "&type=resume");
-      $("#biodataLink").attr("href", "profile.html?person=" + person + "&type=biodata");
+      $("#resumeLink").attr("href", person + "-resume.pdf");
+
+$("#biodataLink").attr("href", person + "-biodata.pdf");
     }
   }
 
